@@ -1,1 +1,1 @@
-Welcome to the CJK wiki!
+Welcome to the CJKV wiki!
